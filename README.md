@@ -85,65 +85,38 @@ My experience spans LLM-powered applications, prompt engineering, model evaluati
 
 ## Experience
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 1. Forward Deployed Engineer
 
-<strong>Forward Deployed Engineer</strong><br/>
-<a href="https://scholified.com/">Scholified</a> · Full-time<br/>
-<sub>August 2026 – Present</sub>
+**Scholified** · Full-time · August 2026 – Present
 
-</td>
-<td width="50%" valign="top">
+[Scholified](https://scholified.com/)
 
-<strong>AI Engineer Intern</strong><br/>
-Ethara AI · Part-time<br/>
-<sub>February 2026 – May 2026</sub>
+### 2. AI Engineer Intern
 
-<details>
-<summary>What I worked on</summary>
-<br/>
-<ul>
-<li>Contributed to LLM post-training workflows, including prompt-response evaluation and AI output validation.</li>
-<li>Supported RLHF-style evaluation focused on reasoning quality, instruction following, and contextual understanding.</li>
-<li>Assisted with AI data annotation, quality assurance, and prompt engineering for model fine-tuning and evaluation.</li>
-</ul>
-</details>
+**Ethara AI** · Part-time · February 2026 – May 2026
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+- Contributed to LLM post-training workflows, including prompt-response evaluation and AI output validation.
+- Supported RLHF-style evaluation focused on reasoning quality, instruction following, and contextual understanding.
+- Assisted with AI data annotation, quality assurance, and prompt engineering for model fine-tuning and evaluation.
 
-<strong>Freelance Web Developer</strong><br/>
-KNK Aquarium · Freelance<br/>
-<sub>February 2025 – April 2025</sub>
+### 3. Freelance Web Developer
 
-<ul>
-<li>Developed a responsive e-commerce website using React, Tailwind CSS, and Node.js.</li>
-<li>Integrated Stripe payment functionality for online transactions.</li>
-<li>Built product discovery and shopping experiences for a client business.</li>
-<li>Supported a website handling 1,500+ monthly visitors, with reported page-load times under 1.8 seconds.</li>
-</ul>
+**KNK Aquarium** · Freelance · February 2025 – April 2025
 
-<a href="https://knkaquarium.com/">Visit Website →</a>
+- Developed a responsive e-commerce website using React, Tailwind CSS, and Node.js.
+- Integrated Stripe payment functionality for online transactions.
+- Built product discovery and shopping experiences for a client business.
+- Supported a website handling 1,500+ monthly visitors, with page-load times under 1.8 seconds.
 
-</td>
-<td width="50%" valign="top">
+[Visit Website](https://knkaquarium.com/)
 
-<strong>Associate Software Intern</strong><br/>
-Growth Say · Internship<br/>
-<sub>May 2024 – June 2024</sub>
+### 4. Associate Software Intern
 
-<ul>
-<li>Contributed to frontend development using Angular, HTML, CSS, and TypeScript.</li>
-<li>Debugged and optimized application code.</li>
-<li>Integrated backend functionality using Node.js and MySQL.</li>
-</ul>
+**Growth Say** · Internship · May 2024 – June 2024
 
-</td>
-</tr>
-</table>
+- Contributed to frontend development using Angular, HTML, CSS, and TypeScript.
+- Debugged and optimized application code.
+- Integrated backend functionality using Node.js and MySQL.
 
 ## Featured Projects
 
